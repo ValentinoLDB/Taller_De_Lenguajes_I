@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1699323832 source:e:\taller de lenguaje i\clase 5\ejercicio6\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+

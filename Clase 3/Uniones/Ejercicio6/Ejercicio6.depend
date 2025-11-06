@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1695148878 source:e:\taller de lenguaje i\clase 3\uniones\ejercicio6\main.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+
